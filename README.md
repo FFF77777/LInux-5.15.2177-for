@@ -1,2 +1,2 @@
-# LInux-5.15.2177-for
-LInux 5.15.2177 for Redmi 23113RKC6C
+# LInux-5.15.218-for
+LInux 5.15.218 for Redmi 23113RKC6C
